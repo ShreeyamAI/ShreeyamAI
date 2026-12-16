@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="280" viewBox="0 0 1080 280" role="img">
+  <style>
+    :root {
+      --bg: #FFFFFF;
+      --card: #F6F8FA;
+      --border: #D0D7DE;
+      --text: #1F2328;
+      --muted: #656D76;
+      --empty: #EBEDF0;
+      --s1: #FEF3C7;
+      --s2: #FCD34D;
+      --s3: #F59E0B;
+      --s4: #B45309;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0D1117;
+        --card: #161B22;
+        --border: #30363D;
+        --text: #E6EDF3;
+        --muted: #8B949E;
+        --empty: #21262D;
+        --s1: #451A03;
+        --s2: #92400E;
+        --s3: #D97706;
+        --s4: #FBBF24;
+      }
+    }
+    * { box-sizing: border-box; }
+    text {
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      fill: var(--text);
+    }
+    .muted { fill: var(--muted); }
+    .accent { fill: var(--s4); }
+    .card-bg { fill: var(--card); stroke: var(--border); stroke-width: 1.5; }
+    @keyframes popIn {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      4% { opacity: 0.15; transform: scale(0.7); }
+      12% { opacity: 1; transform: scale(1); }
+    }
+    @keyframes fadeSlide {
+      0%, 100% { opacity: 1; transform: translateY(0); }
+      4% { opacity: 0; transform: translateY(6px); }
+      14% { opacity: 1; transform: translateY(0); }
+    }
+    .sq {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: popIn 14s ease-in-out infinite;
+    }
+    .row-anim {
+      animation: fadeSlide 14s ease-in-out infinite;
+    }
+  </style>
+  <rect class="card-bg" x="1" y="1" width="1078" height="278" rx="16" />
+  
+    <text x="36" y="40" font-size="14" font-weight="700" class="muted">GIT LOG --GRAPH · ABOUT ME</text>
+    
+      <g class="row-anim" style="animation-delay:0.40s">
+        <line x1="48" y1="68" x2="48" y2="232" stroke="var(--border)" stroke-width="2" />
+        <rect x="41" y="66" width="14" height="14" rx="3" fill="var(--s4)" />
+        <text x="72" y="76" font-size="13" class="accent">a1b2c3d</text>
+        <text x="148" y="76" font-size="14" font-weight="500">feat: learning Python, JavaScript, HTML &amp; CSS in B.Tech 1st sem</text>
+        <text x="1044" y="76" font-size="12" class="muted" text-anchor="end">today</text>
+      </g>
+    
+      <g class="row-anim" style="animation-delay:0.52s">
+        <line x1="48" y1="68" x2="48" y2="232" stroke="var(--border)" stroke-width="2" />
+        <rect x="41" y="114" width="14" height="14" rx="3" fill="var(--s2)" />
+        <text x="72" y="124" font-size="13" class="accent">e4f5g6h</text>
+        <text x="148" y="124" font-size="14" font-weight="500">chore: building small CLI tools &amp; problem-solving daily</text>
+        <text x="1044" y="124" font-size="12" class="muted" text-anchor="end">1 week ago</text>
+      </g>
+    
+      <g class="row-anim" style="animation-delay:0.64s">
+        <line x1="48" y1="68" x2="48" y2="232" stroke="var(--border)" stroke-width="2" />
+        <rect x="41" y="162" width="14" height="14" rx="3" fill="var(--s2)" />
+        <text x="72" y="172" font-size="13" class="accent">i7j8k9l</text>
+        <text x="148" y="172" font-size="14" font-weight="500">ship: first semester mini-projects &amp; GitHub portfolio</text>
+        <text x="1044" y="172" font-size="12" class="muted" text-anchor="end">1 month ago</text>
+      </g>
+    
+      <g class="row-anim" style="animation-delay:0.76s">
+        <line x1="48" y1="68" x2="48" y2="232" stroke="var(--border)" stroke-width="2" />
+        <rect x="41" y="210" width="14" height="14" rx="3" fill="var(--s2)" />
+        <text x="72" y="220" font-size="13" class="accent">m0n1o2p</text>
+        <text x="148" y="220" font-size="14" font-weight="500">init: started coding journey &amp; fell in love with building</text>
+        <text x="1044" y="220" font-size="12" class="muted" text-anchor="end">1 year ago</text>
+      </g>
+    
+  
+</svg>

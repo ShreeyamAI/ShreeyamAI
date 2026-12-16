@@ -1,0 +1,123 @@
+{
+  "username": "Shreeyam07",
+  "shortName": "Shreeyam",
+  "role": "B.Tech 1st Sem CS Student · Exploring code & building projects",
+  "location": "Bangalore, India",
+  "avatar": "profile/avatar.jpg",
+  "about": [
+    {
+      "when": "today",
+      "hash": "a1b2c3d",
+      "message": "feat: learning Python, JavaScript, HTML & CSS in B.Tech 1st sem"
+    },
+    {
+      "when": "1 week ago",
+      "hash": "e4f5g6h",
+      "message": "chore: building small CLI tools & problem-solving daily"
+    },
+    {
+      "when": "1 month ago",
+      "hash": "i7j8k9l",
+      "message": "ship: first semester mini-projects & GitHub portfolio"
+    },
+    {
+      "when": "1 year ago",
+      "hash": "m0n1o2p",
+      "message": "init: started coding journey & fell in love with building"
+    }
+  ],
+  "stack": [
+    { "name": "C", "slug": "c" },
+    { "name": "C++", "slug": "cplusplus" },
+    { "name": "Python", "slug": "python" },
+    { "name": "JavaScript", "slug": "javascript" },
+    { "name": "HTML5", "slug": "html5" },
+    { "name": "CSS3", "slug": "css3" },
+    { "name": "Node.js", "slug": "nodedotjs" },
+    { "name": "React", "slug": "react" },
+    { "name": "Tailwind CSS", "slug": "tailwindcss" },
+    { "name": "Git", "slug": "git" },
+    { "name": "GitHub", "slug": "github" },
+    { "name": "VS Code", "slug": "visualstudiocode" },
+    { "name": "Linux", "slug": "linux" },
+    { "name": "SQLite", "slug": "sqlite" },
+    { "name": "Bash", "slug": "gnubash" },
+    { "name": "Markdown", "slug": "markdown" }
+  ],
+  "repos": [
+    {
+      "name": "campus-cli-notes",
+      "url": "https://github.com/Shreeyam07/campus-cli-notes",
+      "description": "Fast terminal note-taking & semester study tracker built in Node.js.",
+      "language": "JavaScript",
+      "tags": ["cli", "nodejs", "productivity"]
+    },
+    {
+      "name": "dsa-sem1-practice",
+      "url": "https://github.com/Shreeyam07/dsa-sem1-practice",
+      "description": "Clean implementations of classic algorithms and C/C++ lab exercises.",
+      "language": "C++",
+      "tags": ["algorithms", "cpp", "btech"]
+    },
+    {
+      "name": "py-weather-widget",
+      "url": "https://github.com/Shreeyam07/py-weather-widget",
+      "description": "Minimalist Bangalore weather & AQI fetcher with terminal sparklines.",
+      "language": "Python",
+      "tags": ["python", "api", "terminal"]
+    },
+    {
+      "name": "Shreeyam07",
+      "url": "https://github.com/Shreeyam07/Shreeyam07",
+      "description": "Animated 9-card SVG bento-grid GitHub profile README.",
+      "language": "JavaScript",
+      "tags": ["svg", "github-actions", "readme"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "slug": "github",
+      "url": "https://github.com/Shreeyam07",
+      "handle": "@Shreeyam07"
+    },
+    {
+      "label": "LinkedIn",
+      "slug": "linkedin",
+      "url": "https://www.linkedin.com/in/shreeyam-yadav-10652a38a/",
+      "handle": "shreeyam-yadav"
+    },
+    {
+      "label": "Instagram",
+      "slug": "instagram",
+      "url": "https://www.instagram.com/shreeyam___yadav/",
+      "handle": "@shreeyam___yadav"
+    },
+    {
+      "label": "Email",
+      "slug": "gmail",
+      "url": "mailto:contact.shreeyam@hmail.com",
+      "handle": "contact.shreeyam"
+    }
+  ],
+  "theme": {
+    "dark": {
+      "bg": "#0D1117",
+      "card": "#161B22",
+      "border": "#30363D",
+      "text": "#E6EDF3",
+      "muted": "#8B949E",
+      "empty": "#21262D",
+      "shades": ["#451A03", "#92400E", "#D97706", "#FBBF24"]
+    },
+    "light": {
+      "bg": "#FFFFFF",
+      "card": "#F6F8FA",
+      "border": "#D0D7DE",
+      "text": "#1F2328",
+      "muted": "#656D76",
+      "empty": "#EBEDF0",
+      "shades": ["#FEF3C7", "#FCD34D", "#F59E0B", "#B45309"]
+    }
+  }
+}

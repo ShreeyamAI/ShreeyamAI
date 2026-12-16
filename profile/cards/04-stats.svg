@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="528" height="240" viewBox="0 0 528 240" role="img">
+  <style>
+    :root {
+      --bg: #FFFFFF;
+      --card: #F6F8FA;
+      --border: #D0D7DE;
+      --text: #1F2328;
+      --muted: #656D76;
+      --empty: #EBEDF0;
+      --s1: #FEF3C7;
+      --s2: #FCD34D;
+      --s3: #F59E0B;
+      --s4: #B45309;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0D1117;
+        --card: #161B22;
+        --border: #30363D;
+        --text: #E6EDF3;
+        --muted: #8B949E;
+        --empty: #21262D;
+        --s1: #451A03;
+        --s2: #92400E;
+        --s3: #D97706;
+        --s4: #FBBF24;
+      }
+    }
+    * { box-sizing: border-box; }
+    text {
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      fill: var(--text);
+    }
+    .muted { fill: var(--muted); }
+    .accent { fill: var(--s4); }
+    .card-bg { fill: var(--card); stroke: var(--border); stroke-width: 1.5; }
+    @keyframes popIn {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      4% { opacity: 0.15; transform: scale(0.7); }
+      12% { opacity: 1; transform: scale(1); }
+    }
+    @keyframes fadeSlide {
+      0%, 100% { opacity: 1; transform: translateY(0); }
+      4% { opacity: 0; transform: translateY(6px); }
+      14% { opacity: 1; transform: translateY(0); }
+    }
+    .sq {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: popIn 14s ease-in-out infinite;
+    }
+    .row-anim {
+      animation: fadeSlide 14s ease-in-out infinite;
+    }
+  </style>
+  <rect class="card-bg" x="1" y="1" width="526" height="238" rx="16" />
+  
+    <text x="32" y="40" font-size="14" font-weight="700" class="muted">GITHUB STATS</text>
+    <text x="496" y="40" font-size="11" class="muted" text-anchor="end">sample data</text>
+    
+      <g class="row-anim" style="animation-delay:0.60s">
+        <rect x="32" y="60" width="14" height="14" rx="3" fill="var(--s3)" />
+        <text x="56" y="72" font-size="13" class="muted">Commits</text>
+        <text x="242" y="72" font-size="16" font-weight="700" text-anchor="end">148</text>
+      </g>
+    
+      <g class="row-anim" style="animation-delay:0.68s">
+        <rect x="272" y="60" width="14" height="14" rx="3" fill="var(--s3)" />
+        <text x="296" y="72" font-size="13" class="muted">Pull Requests</text>
+        <text x="482" y="72" font-size="16" font-weight="700" text-anchor="end">19</text>
+      </g>
+    
+      <g class="row-anim" style="animation-delay:0.76s">
+        <rect x="32" y="112" width="14" height="14" rx="3" fill="var(--s3)" />
+        <text x="56" y="124" font-size="13" class="muted">Issues</text>
+        <text x="242" y="124" font-size="16" font-weight="700" text-anchor="end">12</text>
+      </g>
+    
+      <g class="row-anim" style="animation-delay:0.84s">
+        <rect x="272" y="112" width="14" height="14" rx="3" fill="var(--s3)" />
+        <text x="296" y="124" font-size="13" class="muted">Repositories</text>
+        <text x="482" y="124" font-size="16" font-weight="700" text-anchor="end">14</text>
+      </g>
+    
+      <g class="row-anim" style="animation-delay:0.92s">
+        <rect x="32" y="164" width="14" height="14" rx="3" fill="var(--s3)" />
+        <text x="56" y="176" font-size="13" class="muted">Stars Earned</text>
+        <text x="242" y="176" font-size="16" font-weight="700" text-anchor="end">27</text>
+      </g>
+    
+      <g class="row-anim" style="animation-delay:1.00s">
+        <rect x="272" y="164" width="14" height="14" rx="3" fill="var(--s3)" />
+        <text x="296" y="176" font-size="13" class="muted">Followers</text>
+        <text x="482" y="176" font-size="16" font-weight="700" text-anchor="end">18</text>
+      </g>
+    
+  
+</svg>
