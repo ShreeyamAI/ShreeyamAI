@@ -158,31 +158,37 @@ function getSampleData() {
 }
 
 async function renderHeader(config) {
-  const cols = 22;
-  const rows = 22;
-  const cell = 14;
-  const gap = 3;
+  const imgSize = 368;
   const startX = 34;
-  const startY = 24;
+  const startY = 26;
 
-  const { data } = await sharp(path.resolve(config.avatar))
-    .resize(cols, rows, { fit: 'cover', position: 'attention' })
-    .grayscale()
-    .raw()
-    .toBuffer({ resolveWithObject: true });
+  const imgBuffer = await sharp(path.resolve(config.avatar))
+    .resize(imgSize, imgSize, { fit: 'cover', position: 'attention' })
+    .jpeg({ quality: 90 })
+    .toBuffer();
+  const imgBase64 = imgBuffer.toString('base64');
 
-  const shadeVars = ['var(--empty)', 'var(--s1)', 'var(--s2)', 'var(--s3)', 'var(--s4)'];
-  let avatarSquares = '';
-  for (let r = 0; r < rows; r += 1) {
-    for (let c = 0; c < cols; c += 1) {
-      const lum = data[r * cols + c];
-      const idx = Math.min(4, Math.floor((lum / 256) * 5));
-      const x = startX + c * (cell + gap);
-      const y = startY + r * (cell + gap);
-      const delay = ((c + r) * 0.03).toFixed(2);
-      avatarSquares += `<rect class="sq" x="${x}" y="${y}" width="${cell}" height="${cell}" rx="3" fill="${shadeVars[idx]}" style="animation-delay:${delay}s" />`;
-    }
+  const shadeVars = ['var(--s1)', 'var(--s2)', 'var(--s3)', 'var(--s4)'];
+  let frameSquares = '';
+  const sq = 10;
+  const step = 14;
+  for (let i = 0; i < 27; i += 1) {
+    const shade = shadeVars[i % shadeVars.length];
+    const delay = (i * 0.04).toFixed(2);
+    frameSquares += `<rect class="sq" x="${startX + i * step}" y="${startY - 14}" width="${sq}" height="${sq}" rx="2" fill="${shade}" style="animation-delay:${delay}s" />`;
+    frameSquares += `<rect class="sq" x="${startX + i * step}" y="${startY + imgSize + 4}" width="${sq}" height="${sq}" rx="2" fill="${shade}" style="animation-delay:${delay}s" />`;
   }
+
+  const avatarSquares = `
+    <defs>
+      <clipPath id="avatar-clip">
+        <rect x="${startX}" y="${startY}" width="${imgSize}" height="${imgSize}" rx="16" />
+      </clipPath>
+    </defs>
+    ${frameSquares}
+    <image href="data:image/jpeg;base64,${imgBase64}" x="${startX}" y="${startY}" width="${imgSize}" height="${imgSize}" clip-path="url(#avatar-clip)" />
+    <rect x="${startX}" y="${startY}" width="${imgSize}" height="${imgSize}" rx="16" fill="none" stroke="var(--s4)" stroke-width="2" />
+  `;
 
   const name = config.shortName.toUpperCase();
   const px = 11;
